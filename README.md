@@ -1,11 +1,17 @@
-# Monster Automation для Cursor
+# Monster Automation для Cursor и Devin
 
 Один пакет для всех сотрудников, **отдельный персональный ключ для каждого**. После установки команды доступны через `/` во всех локальных проектах Cursor. Ключ разрешает доступ к MCP, а не скачивание пакета. Без действительного ключа сценарии не запускаются.
 
 Публичный репозиторий плагина: https://github.com/monster-automation/plugin  
 В репозитории нет ключей и полных сценариев — только ярлыки команд.
 
-## Установка сотруднику
+## Установка в Devin
+
+1. В Devin откройте **Customize** → **Plugins** → **+ Add** и вставьте адрес: `https://github.com/monster-automation/plugin`. Либо в CLI: `devin plugins install monster-automation/plugin`.
+2. Ключ задаётся один раз в секрете `MCP_MA_TOKEN` в настройках Devin; MCP-подключение `monster-automation` уже должно быть настроено администратором. Плагин содержит только ярлыки команд.
+3. Обновление: **Update** в списке плагинов или `devin plugins update monster-automation`.
+
+## Установка сотруднику (Cursor)
 
 Рекомендуемый путь — из GitHub, без терминала и Node.js.
 
