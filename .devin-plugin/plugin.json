@@ -1,6 +1,6 @@
 {
   "name": "monster-automation",
-  "version": "1.4.4",
+  "version": "1.6.0",
   "description": "Ярлыки сценариев Monster Automation (ma-*) для Devin; сценарии загружаются через Monster Automation MCP.",
   "repository": "https://github.com/monster-automation/plugin",
   "logo": "monster-automation/assets/logo.png",
